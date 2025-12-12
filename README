@@ -1,0 +1,23 @@
+# Skypay Technical Tests - Solutions
+
+## Structure
+- Test1 (Banking Service)
+  - Transaction.java
+  - Account.java
+  - BankMain.java
+
+- Test2 (Hotel Reservation)
+  - RoomType.java
+  - Room.java
+  - User.java
+  - Booking.java
+  - Service.java
+  - HotelMain.java
+
+## Comment exécuter
+1. Compiler:
+   javac *.java
+2. Lancer test 1:
+   java BankMain
+3. Lancer test 2:
+   java HotelMain
